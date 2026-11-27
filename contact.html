@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact B Mohith Sai Ram (B.Tech CSE) using an accessible, keyboard-friendly contact form for internships, projects, or collaboration.">
+  <meta name="author" content="B Mohith Sai Ram">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bmohithsairam.github.io/portfolio/contact.html">
+  <title>Contact | B Mohith Sai Ram - B.Tech CSE</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="B Mohith Sai Ram Home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>B Mohith Sai Ram</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary Navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-header" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="eyebrow">Connect</p>
+        <h1 id="contact-title">Contact Me</h1>
+        <p class="lead">Have an internship opportunity, project idea, or technical question? Send a message below.</p>
+      </div>
+    </section>
+
+    <section class="section-pad" aria-labelledby="form-section-heading">
+      <div class="container two-col-layout">
+        <div class="card">
+          <h2 id="form-section-heading">Send a Direct Message</h2>
+          <p class="form-note">Fields marked with <span aria-hidden="true">*</span><span class="visually-hidden">an asterisk</span> are required.</p>
+
+          <form id="contact-form" novalidate aria-describedby="form-status">
+            <fieldset class="form-fieldset">
+              <legend class="visually-hidden">Your Contact Details</legend>
+
+              <div class="form-group">
+                <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="name-error"
+                  placeholder="Enter your full name">
+                <span id="name-error" class="error-msg" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="email-error"
+                  placeholder="you@example.com">
+                <span id="email-error" class="error-msg" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Inquiry Topic <span aria-hidden="true">*</span></label>
+                <select
+                  id="subject"
+                  name="subject"
+                  required
+                  aria-required="true"
+                  aria-describedby="subject-error">
+                  <option value="">-- Select a topic --</option>
+                  <option value="internship">Internship / Recruitment</option>
+                  <option value="collaboration">Project Collaboration</option>
+                  <option value="general">General Question</option>
+                </select>
+                <span id="subject-error" class="error-msg" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  aria-required="true"
+                  aria-describedby="message-hint message-error"
+                  placeholder="Write your message here..."></textarea>
+                <small id="message-hint" class="hint-text">Minimum 15 characters.</small>
+                <span id="message-error" class="error-msg" role="alert" aria-live="polite"></span>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <aside class="card" aria-labelledby="direct-info-heading">
+          <h2 id="direct-info-heading">Direct Details</h2>
+          <dl class="snapshot-list">
+            <div class="snapshot-item">
+              <dt>Name</dt>
+              <dd>B Mohith Sai Ram</dd>
+            </div>
+            <div class="snapshot-item">
+              <dt>Program</dt>
+              <dd>B.Tech Computer Science &amp; Engineering (CSE)</dd>
+            </div>
+            <div class="snapshot-item">
+              <dt>Accessibility Standard</dt>
+              <dd>100% Tab-Navigable &amp; Screen-Reader Verified</dd>
+            </div>
+            <div class="snapshot-item">
+              <dt>Response Time</dt>
+              <dd>Typically within 24 hours</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>&copy; <time datetime="2026">2026</time> B Mohith Sai Ram. Built with Semantic HTML5 &amp; WCAG Standards.</p>
+      <nav aria-label="Footer Navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
